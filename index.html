@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Refugio Gatitos - Centro de adopción</title>
+  <meta name="description" content="Landing page para un centro de adopción de gatitos. Encuentra, conoce y adopta un gatito seguro y amoroso.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container">
+      <div class="logo">Refugio Gatitos</div>
+      <nav class="main-nav">
+        <a href="#available">Gatitos</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Encuentra a tu nuevo mejor amigo</h1>
+        <p>Refugio Gatitos es un centro de adopción dedicado a rescatar, cuidar y encontrar hogares amorosos para gatitos. Consulta los gatitos disponibles y solicita una adopción.</p>
+        <p><a class="btn" href="#available">Ver gatitos disponibles</a></p>
+      </div>
+    </section>
+
+    <section id="available" class="features container">
+  <h2>Gatitos disponibles</h2>
+
+      <div class="cat-grid">
+        <figure class="cat-card">
+          <img src="assets/kata.jpg" alt="Kata" class="cat-photo">
+          <figcaption><strong>Kata</strong><br><span>Gatita juguetona, alrededor de 2 meses. Muy curiosa y sociable.</span></figcaption>
+        </figure>
+
+        <figure class="cat-card">
+          <img src="assets/clark.jpg" alt="Clark" class="cat-photo">
+          <figcaption><strong>Clark</strong><br><span>Adulto tranquilo, ideal para hogares calmados.</span></figcaption>
+        </figure>
+
+        <figure class="cat-card">
+          <img src="assets/snow.jpg" alt="Nieve" class="cat-photo">
+          <figcaption><strong>Nieve</strong><br><span>Gatita de pelaje claro y ojos expresivos.</span></figcaption>
+        </figure>
+
+        <figure class="cat-card">
+          <img src="assets/kena_miel.jpg" alt="Kena y Miel" class="cat-photo">
+          <figcaption><strong>Kena &amp; Miel</strong><br><span>Parejita cariñosa; se recomienda adopción conjunta si es posible.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>Sobre Refugio Gatitos</h2>
+      <p>Somos un equipo de voluntarios que rescata gatitos abandonados y los prepara para la adopción: alimentación, atención veterinaria básica, socialización y seguimiento post-adopción. Nuestra prioridad es el bienestar animal y encontrar hogares responsables.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contacto & Solicitudes de adopción</h2>
+      <form action="mailto:adopciones@refugiogatitos.org" method="post" enctype="text/plain" class="contact-form">
+        <label>Nombre
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Mensaje (cuéntanos por qué quieres adoptar)
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Enviar solicitud</button>
+      </form>
+      <p class="note">O envía un email a <a href="mailto:adopciones@refugiogatitos.org">adopciones@refugiogatitos.org</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 MiProyecto</div>
+  </footer>
+</body>
+</html>
